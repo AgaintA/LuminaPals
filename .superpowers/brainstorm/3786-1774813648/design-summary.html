@@ -1,0 +1,52 @@
+<h2>聊天对话框设计 — 汇总</h2>
+
+<div class="section">
+<h3>视觉风格</h3>
+<p>左对齐气泡，类 iMessage/微信风格。Lumina 气泡绿色系，用户气泡灰色系。底部固定输入框。</p>
+</div>
+
+<div class="section">
+<h3>交互</h3>
+<ul>
+<li>休息期开始 → Lumina 自动发问候气泡</li>
+<li>用户随时可输入消息</li>
+<li>输入框固定在底部，回车发送</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>历史记录</h3>
+<ul>
+<li>长期保留，存 localStorage</li>
+<li>聊天框内左侧有历史列表，点击切换对话</li>
+<li>新对话自动创建</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>组件结构</h3>
+<ul>
+<li><strong>ChatPanel.vue</strong> — 主面板，左侧历史列表 + 右侧对话区</li>
+<li><strong>MessageBubble.vue</strong> — 单条气泡</li>
+<li><strong>ChatInput.vue</strong> — 底部输入框</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>数据</h3>
+<pre>
+message: { id, role: 'user'|'lumina', text, timestamp }
+conversation: { id, title, messages: [] }
+chatStore: {
+  conversations: [],
+  activeConversationId,
+  sendMessage(text),
+  switchConversation(id),
+  startNewConversation()
+}
+</pre>
+</div>
+
+<button class="confirm-btn" onclick="toggleSelect({choice:'confirmed'})">
+  确认，开始写设计文档
+</button>

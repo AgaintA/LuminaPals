@@ -1,0 +1,1 @@
+{"type":"click","text":"C\n    \n      store 状态判断\n      appStore 或专门 store 里的 `hasSeenOnboarding` 字段\n      和 app 状态统一管理，更规范","choice":"c","id":null,"timestamp":1774810514489}

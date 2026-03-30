@@ -1,0 +1,32 @@
+<h2>首次打开判断机制</h2>
+<p class="subtitle">怎么知道用户是不是第一次打开应用？</p>
+
+<div class="options">
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>localStorage 标志位</h3>
+      <p>首次完成后写入 `onboardingCompleted: true`</p>
+      <p>应用启动时读取，决定显示哪条路由</p>
+      <p>简单，无后端依赖</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>URL 参数控制</h3>
+      <p>用 URL hash 或 query 判断（如 `#/onboarding` vs `#/`）</p>
+      <p>方便调试，可手动触发重置</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>store 状态判断</h3>
+      <p>appStore 或专门 store 里的 `hasSeenOnboarding` 字段</p>
+      <p>和 app 状态统一管理，更规范</p>
+    </div>
+  </div>
+</div>

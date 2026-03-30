@@ -1,0 +1,31 @@
+<h2>Tab 切换动效</h2>
+<p class="subtitle">切换宠物/动作/场景/音乐 Tab 时，内容如何过渡？</p>
+
+<div class="options">
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>即时切换（无动画）</h3>
+      <p>点击 Tab → 内容立即切换</p>
+      <p>快速、直接，符合简约克制的设计原则</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>淡入淡出（300ms）</h3>
+      <p>旧内容淡出 → 新内容淡入</p>
+      <p>柔和过渡，稍有延迟感</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>卡片依次弹入</h3>
+      <p>切换后每个卡片依次弹入（stagger 动画）</p>
+      <p>更有活力，但稍显"热闹"</p>
+    </div>
+  </div>
+</div>

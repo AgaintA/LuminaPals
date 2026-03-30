@@ -1,0 +1,48 @@
+<h2>聊天对话框设计 — 更新版</h2>
+
+<div class="section">
+<h3>触发机制（重要变化）</h3>
+<ul>
+<li>休息期开始 → Lumina 发问候消息</li>
+<li>消息图标出现<strong style="color:red">红点提示</strong></li>
+<li>用户<strong>点击图标</strong> → 弹出聊天对话框</li>
+<li>点击其他区域 / 关闭按钮 → 对话框隐藏</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>消息图标按钮</h3>
+<ul>
+<li>位于主界面某个位置（如右上角或侧边栏）</li>
+<li>有未读消息时显示红点</li>
+<li>无未读消息时显示普通消息图标</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>聊天对话框内容</h3>
+<ul>
+<li>左对齐气泡风格（Lumina 绿色 / 用户灰色）</li>
+<li>底部固定输入框，回车发送</li>
+<li>左侧有历史记录列表，点击切换</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>数据</h3>
+<pre>
+chatStore: {
+  hasUnread: boolean          // 红点判断
+  conversations: []
+  activeConversationId
+  sendMessage(text)
+  switchConversation(id)
+  startNewConversation()
+  markAsRead()              // 打开时清除红点
+}
+</pre>
+</div>
+
+<button class="confirm-btn" onclick="toggleSelect({choice:'confirmed'})">
+  确认，开始写设计文档
+</button>

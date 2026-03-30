@@ -1,0 +1,24 @@
+<h2>聊天记录存储与查看</h2>
+<p class="subtitle">长期保留的聊天记录存在哪？怎么用？</p>
+
+<div class="options">
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>localStorage + 聊天界面内切换</h3>
+      <p>聊天记录存 localStorage</p>
+      <p>聊天框内有历史记录列表，点击切换</p>
+      <p>无需新建页面</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Tauri 后端存储</h3>
+      <p>通过 IPC 存到 Rust 后端</p>
+      <p>更安全，跨窗口可访问</p>
+      <p>实现复杂度稍高</p>
+    </div>
+  </div>
+</div>

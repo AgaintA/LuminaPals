@@ -1,0 +1,34 @@
+<h2>Collection 项目卡片 — 解锁状态展示</h2>
+<p class="subtitle">每个可解锁项目的卡片应该怎么显示状态？</p>
+
+<div class="options">
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>锁定时灰显 + 锁图标</h3>
+      <p>未解锁：灰色半透明 + 右上角锁</p>
+      <p>已解锁：正常彩色显示</p>
+      <p>简洁直观，状态一目了然</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>锁定时覆盖层 + 价格标签</h3>
+      <p>未解锁：深色覆盖层 + 中间显示所需 Flow 值</p>
+      <p>已解锁：无覆盖层</p>
+      <p>突出"需要多少 Flow"的感知</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>锁定时模糊预览</h3>
+      <p>未解锁：内容模糊（blur）+ 价格角标</p>
+      <p>已解锁：清晰显示</p>
+      <p>让用户看到解锁后是什么，但不完全暴露</p>
+    </div>
+  </div>
+</div>

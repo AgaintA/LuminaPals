@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Default desktop capability for LuminaPals.",
+  "windows": ["main"],
+  "permissions": ["core:default", "store:allow-get", "store:allow-set", "store:allow-delete", "store:allow-save", "store:allow-load"]
+}

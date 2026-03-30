@@ -1,0 +1,34 @@
+<h2>解锁确认流程</h2>
+<p class="subtitle">用户点击锁定项目后的交互流程？</p>
+
+<div class="options">
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>点击 → 弹出确认对话框</h3>
+      <p>点击锁定项目 → Modal 弹窗确认"消耗 X Flow 解锁？"</p>
+      <p>确认 → 解锁成功提示 → 关闭 Modal</p>
+      <p>明确的两步操作，有安全感</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>点击 → 直接解锁（无确认）</h3>
+      <p>点击锁定项目 → 直接消耗 Flow 并解锁</p>
+      <p>适合 Flow 充足时快速操作</p>
+      <p>缺少确认步骤，有误触风险</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>点击 → 出现选择菜单（解锁/预览）</h3>
+      <p>点击 → 出现气泡菜单：解锁 / 预览动画</p>
+      <p>预览可在解锁前看效果</p>
+      <p>操作稍多，但更完整</p>
+    </div>
+  </div>
+</div>

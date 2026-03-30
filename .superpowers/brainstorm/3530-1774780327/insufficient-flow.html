@@ -1,0 +1,34 @@
+<h2>Flow 余额不足时</h2>
+<p class="subtitle">用户点击解锁但 Flow 不够，怎么办？</p>
+
+<div class="options">
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>按钮禁用 + 提示文案</h3>
+      <p>余额不足时解锁按钮显示为灰色/禁用</p>
+      <p>按钮旁显示"还需要 X Flow"</p>
+      <p>温和引导，不打断操作</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>点击后弹出提示</h3>
+      <p>点击解锁 → Toast/Modal 提示"Flow 不足，还需 X Flow"</p>
+      <p>不阻止点击，但明确告知原因</p>
+      <p>用户知道差距在哪里</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>显示快捷提示 + 获得 Flow 方式</h3>
+      <p>余额不足提示 + 简短说明如何获得更多 Flow</p>
+      <p>比如"完成专注可获得 Flow"</p>
+      <p>帮助用户了解 Flow 系统</p>
+    </div>
+  </div>
+</div>
